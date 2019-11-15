@@ -1,5 +1,5 @@
 The tests is done with 4 machines in an AWS environment.  
-The 4 machines are [cn5.large](https://aws.amazon.com/ec2/instance-types/c5/) instance type running Debian 9.
+The 4 machines are [c5n.large](https://aws.amazon.com/ec2/instance-types/c5/) instance type running Debian 9.
 
 * 1 machine launching sbulb : `python3 ulb.py eth0 -vs virtual-server-ip -cfg ulb.ini  -p 5683`
 * 2 machine simulating real servers : on this machine we capture traffice with :  `tcpdump udp port 5683 -w test1.pcap`
